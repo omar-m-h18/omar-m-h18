@@ -15,5 +15,3 @@ See them all in my [portfolio](https://omar-m-h18.github.io/portfolio/).
 - **[MathForge](https://omar-m-h18.github.io/MathForge/)** ([GitHub](https://github.com/omar-m-h18/MathForge)) — Maths practice that sets fresh problems at your level, gives step-by-step hints, and keeps score of your progress.
 
 ---
-
-I build with plain HTML, CSS and JavaScript where they do the job, and keep things working offline where it makes sense.
