@@ -1,27 +1,19 @@
-### Hi, I'm Omar Haddad 👋
+## Omar Haddad
 
-Tech-savvy for years, first commit in **June 2026**.  
-No formal software degree—I build small, fast, self-contained web apps, games, and offline tools that skip unnecessary frameworks and respect the user.
+I take ideas, build them, and ship them.
 
----
+I build web apps and games, then put them online so people can actually use them.
 
-### What I'm Building
+### Featured work
 
-- **[SleepAgenda](https://sleepagenda.netlify.app)** *(private repo)* — Bilingual (English & Arabic) sleep and task planner for students with a Green/Amber/Red bedtime fit check, 7-hour sleep floor tracking, and consent-first health-data privacy.
-- **[ExpiresSoon](https://expiressoon.netlify.app)** — Renewal and expiration tracker for licenses, subscriptions, documents, and insurance policies, with a zero-signup private demo sandbox.
-- **[MathForge](https://github.com/omar-m-h18/MathForge)** — Zero-dependency adaptive math practice app and offline rule-based tutor (6 stages, 24 skills, exact rational arithmetic, misconception diagnostics, and SVG visualizers).
-- **[Courier Earth — Solo](https://github.com/omar-m-h18/courier-earth-solo)** ([Play live](https://omar-m-h18.github.io/courier-earth-solo/)) — ~294 KB single-file offline 2D cargo delivery game built from Natural Earth 110m geometry, running at 60 Hz with Canvas 2D and Web Audio synthesis.
+See them all in my [portfolio](https://omar-m-h18.github.io/portfolio/).
 
----
-
-### How I Like to Build
-
-- **Zero-dependency craft:** Plain HTML, CSS, and Vanilla JavaScript whenever native browser APIs do the job.
-- **Offline-first & lightweight:** Software that runs from a local file or stays lean on modest hardware.
-- **Deterministic logic:** Exact math, rule-based state machines, and automated verification tests.
+- **[SleepAgenda](https://sleepagenda.netlify.app)** *(private repo)* — A planner for students juggling study tasks and sleep. Add today's tasks and how long each will take, and it checks whether they realistically fit before bedtime.
+- **[ExpiresSoon](https://expiressoon.netlify.app)** ([GitHub](https://github.com/omar-m-h18/ExpiresSoon)) — For small businesses keeping track of licences, visas, insurance and subscriptions: what is still fine, what is expiring soon, and what has already run out.
+- **[focus-guard](https://github.com/omar-m-h18/focus-guard)** — A small desktop app for Linux. Tell it what you're working on, and if you drift away to something else, it lets you know and explains why. Everything stays on your own computer.
+- **[Courier Earth — Solo](https://omar-m-h18.github.io/courier-earth-solo/)** ([GitHub](https://github.com/omar-m-h18/courier-earth-solo)) — A flying game about delivering cargo between cities worldwide: pick up a job, plan your route, refuel, and get paid on arrival.
+- **[MathForge](https://omar-m-h18.github.io/MathForge/)** ([GitHub](https://github.com/omar-m-h18/MathForge)) — Maths practice that sets fresh problems at your level, gives step-by-step hints, and keeps score of your progress.
 
 ---
 
-### Tools in the Box
-
-`HTML5` · `CSS3` · `Vanilla JavaScript` · `Canvas 2D` · `Web Audio API` · `SVG` · `Python 3` · `GTK3 / X11` · `Git`
+I build with plain HTML, CSS and JavaScript where they do the job, and keep things working offline where it makes sense.
