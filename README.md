@@ -13,5 +13,3 @@ See them all in my [portfolio](https://omar-m-h18.github.io/portfolio/).
 - **[focus-guard](https://github.com/omar-m-h18/focus-guard)** — A small desktop app for Linux. Tell it what you're working on, and if you drift away to something else, it lets you know and explains why. Everything stays on your own computer.
 - **[Courier Earth — Solo](https://omar-m-h18.github.io/courier-earth-solo/)** ([GitHub](https://github.com/omar-m-h18/courier-earth-solo)) — A flying game about delivering cargo between cities worldwide: pick up a job, plan your route, refuel, and get paid on arrival.
 - **[MathForge](https://omar-m-h18.github.io/MathForge/)** ([GitHub](https://github.com/omar-m-h18/MathForge)) — Maths practice that sets fresh problems at your level, gives step-by-step hints, and keeps score of your progress.
-
----
